@@ -1,0 +1,1038 @@
+================================================================================
+[T01] (M1) Abrir opção 2 antes da opção 1 (sem dados registados)
+Responsavel : José Castro
+Inputs      : 2 -> 0
+Esperado    : Mensagem "Ainda nao existem dados registados." e regresso ao menu.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Ainda nao existem dados registados.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T02] (M1) Abrir opções 3, 4 e 5 antes de registar temperaturas
+Responsavel : José Castro
+Inputs      : 3 -> 4 -> 5 -> 0
+Esperado    : Mensagem "Ainda nao existem dados registados." apresentada nas 3 opções (3, 4 e 5).
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Ainda nao existem dados registados.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Ainda nao existem dados registados.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Ainda nao existem dados registados.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T03] (M1) Introduzir opção de menu inválida (9)
+Responsavel : José Castro
+Inputs      : 9 -> 0
+Esperado    : Rejeição com "[Erro] Opcao desconhecida. Tenta novamente." e regresso ao menu.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+[Erro] Opcao desconhecida. Tenta novamente.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T04] (M1) Registar 12, 24, 31, 40; tentar registar -1 numa cidade (-1, 20, 20, 20); confirmar estado com opção 2
+Responsavel : José Castro
+Inputs      : 1 (12, 24, 31, 40) -> 1 (-1, 20, 20, 20) -> 2 -> 0
+Esperado    : Rejeição por valor fora de [0, 40]; dados anteriores (12, 24, 31, 40; Soma=107; Média=26) mantidos.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: [Erro] Valor fora de [0, 40]. Operacao anulada; dados anteriores mantidos.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T05] (M1) Registar 12, 24, 31, 40; tentar registar 41 numa cidade (10, 41, 20, 30); confirmar estado com opção 2
+Responsavel : José Castro
+Inputs      : 1 (12, 24, 31, 40) -> 1 (10, 41, 20, 30) -> 2 -> 0
+Esperado    : Rejeição por valor fora de [0, 40]; dados anteriores (12, 24, 31, 40; Soma=107; Média=26) conservados.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: [Erro] Valor fora de [0, 40]. Operacao anulada; dados anteriores mantidos.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T06] (M1/M2/M3) Registar 0, 0, 0, 0 e executar resumo estatístico (opção 2) e histograma (opção 3)
+Responsavel : José Castro, Lana Dias, Libonina Nawa
+Inputs      : 1 (0, 0, 0, 0) -> 2 -> 3 -> 0
+Esperado    : Todas Frio; Mín=0 C (Porto); Máx=0 C (Porto); Soma=0; Média=0 C; 4 barras vazias sem asteriscos.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 0 C - Frio
+Lisboa: 0 C - Frio
+Faro: 0 C - Frio
+Chaves: 0 C - Frio
+Temperatura minima: 0 C (Porto)
+Temperatura maxima: 0 C (Porto)
+Soma das temperaturas: 0
+Media inteira (soma >> 2): 0 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Histograma Textual (cada * = 2 C) ---
+Porto - 0
+Lisboa - 0
+Faro - 0
+Chaves - 0
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T07] (M2) Resumo estatístico e classificação para valores de referência (12, 24, 31, 40)
+Responsavel : Lana Dias
+Inputs      : 1 (12, 24, 31, 40) -> 2 -> 0
+Esperado    : Ameno, Ameno, Quente, Quente; Mín=12 C (Porto); Máx=40 C (Chaves); Soma=107; Média=26 C.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T08] (M3) Histograma textual para valores de referência (12, 24, 31, 40)
+Responsavel : Libonina Nawa
+Inputs      : 1 (12, 24, 31, 40) -> 3 -> 0
+Esperado    : Barras com 6, 12, 15 e 20 asteriscos respetivamente.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Histograma Textual (cada * = 2 C) ---
+Porto - 12 ******
+Lisboa - 24 ************
+Faro - 31 ***************
+Chaves - 40 ********************
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T09] (M4) Codificação hexadecimal em 32 bits e descodificação de 12, 24, 31, 40
+Responsavel : Santiago Fonseca
+Inputs      : 1 (12, 24, 31, 40) -> 4 -> 0
+Esperado    : Palavra W (Hex): 0x0C181F28; valores descodificados 12, 24, 31, 40; confirmação de coincidência.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Codificacao Compacta (32 bits) ---
+Palavra W (Hex): 0x0C181F28
+Palavra W (Bin): 00001100 00011000 00011111 00101000
+Valores descodificados de W:
+Porto: 12 C
+Lisboa: 24 C
+Faro: 31 C
+Chaves: 40 C
+Verificacao: Os valores descodificados coincidem com os originais.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T10] (M4) Representação binária de 32 bits (4 grupos de 8 bits) para 12, 24, 31, 40
+Responsavel : Santiago Fonseca
+Inputs      : 1 (12, 24, 31, 40) -> 4 -> 0
+Esperado    : Palavra W (Bin): 00001100 00011000 00011111 00101000 (sem espaço extra no fim).
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Codificacao Compacta (32 bits) ---
+Palavra W (Hex): 0x0C181F28
+Palavra W (Bin): 00001100 00011000 00011111 00101000
+Valores descodificados de W:
+Porto: 12 C
+Lisboa: 24 C
+Faro: 31 C
+Chaves: 40 C
+Verificacao: Os valores descodificados coincidem com os originais.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T11] (M5) Análise de alertas com valores T07 (12, 24, 31, 40) e limiar L = 25
+Responsavel : Manuel Taboada
+Inputs      : 1 (12, 24, 31, 40) -> 5 (L=25) -> 0
+Esperado    : Máscara 0011; Cidades com alerta: Faro, Chaves; Total de alertas ativos: 2.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): Mascara de alertas (Porto..Chaves): 0011
+Cidades com alerta: Faro, Chaves
+Total de alertas ativos: 2
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T12] (M5) Análise de alertas com valores T07 e limiar inválido L = 41 + confirmação de estado
+Responsavel : Manuel Taboada
+Inputs      : 1 (12, 24, 31, 40) -> 5 (L=41) -> 2 -> 0
+Esperado    : Limiar rejeitado ([Erro] Limiar fora de [0, 40]); temperaturas 12, 24, 31, 40 preservadas.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): [Erro] Limiar fora de [0, 40]. Operacao rejeitada.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T13] (Integração) Substituir registo (12, 24, 31, 40 -> 5, 15, 25, 35) e validar opções 2, 3, 4 e 5 (L=20)
+Responsavel : Grupo 5
+Inputs      : 1 (12,24,31,40) -> 1 (5,15,25,35) -> 2 -> 3 -> 4 -> 5 (L=20) -> 0
+Esperado    : Soma=80, Média=20 C; barras 2, 7, 12, 17; Hex 0x050F1923; Alertas 0011 (Faro, Chaves; Total=2).
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 5 C - Frio
+Lisboa: 15 C - Ameno
+Faro: 25 C - Quente
+Chaves: 35 C - Quente
+Temperatura minima: 5 C (Porto)
+Temperatura maxima: 35 C (Chaves)
+Soma das temperaturas: 80
+Media inteira (soma >> 2): 20 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Histograma Textual (cada * = 2 C) ---
+Porto - 5 **
+Lisboa - 15 *******
+Faro - 25 ************
+Chaves - 35 *****************
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Codificacao Compacta (32 bits) ---
+Palavra W (Hex): 0x050F1923
+Palavra W (Bin): 00000101 00001111 00011001 00100011
+Valores descodificados de W:
+Porto: 5 C
+Lisboa: 15 C
+Faro: 25 C
+Chaves: 35 C
+Verificacao: Os valores descodificados coincidem com os originais.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): Mascara de alertas (Porto..Chaves): 0011
+Cidades com alerta: Faro, Chaves
+Total de alertas ativos: 2
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T14] (Integração) Execução contínua na mesma sessão: 1 (12,24,31,40) -> 2 -> 4 -> 3 -> 5 (L=25) -> 2 -> 0
+Responsavel : Grupo 5
+Inputs      : 1 (12,24,31,40) -> 2 -> 4 -> 3 -> 5 (L=25) -> 2 -> 0
+Esperado    : Sem perda de estado em $t0-$t4 (resumo idêntico no início e fim), todos os módulos corretos e saída limpa.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Codificacao Compacta (32 bits) ---
+Palavra W (Hex): 0x0C181F28
+Palavra W (Bin): 00001100 00011000 00011111 00101000
+Valores descodificados de W:
+Porto: 12 C
+Lisboa: 24 C
+Faro: 31 C
+Chaves: 40 C
+Verificacao: Os valores descodificados coincidem com os originais.
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Histograma Textual (cada * = 2 C) ---
+Porto - 12 ******
+Lisboa - 24 ************
+Faro - 31 ***************
+Chaves - 40 ********************
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): Mascara de alertas (Porto..Chaves): 0011
+Cidades com alerta: Faro, Chaves
+Total de alertas ativos: 2
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 12 C - Ameno
+Lisboa: 24 C - Ameno
+Faro: 31 C - Quente
+Chaves: 40 C - Quente
+Temperatura minima: 12 C (Porto)
+Temperatura maxima: 40 C (Chaves)
+Soma das temperaturas: 107
+Media inteira (soma >> 2): 26 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T15] (M2) Empate total nas quatro cidades (20, 20, 20, 20) — regra de desempate
+Responsavel : Lana Dias
+Inputs      : 1 (20, 20, 20, 20) -> 2 -> 0
+Esperado    : Prevalece a 1.ª cidade na ordem fixa: Mín=20 C (Porto) e Máx=20 C (Porto); Soma=80; Média=20 C.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 20 C - Ameno
+Lisboa: 20 C - Ameno
+Faro: 20 C - Ameno
+Chaves: 20 C - Ameno
+Temperatura minima: 20 C (Porto)
+Temperatura maxima: 20 C (Porto)
+Soma das temperaturas: 80
+Media inteira (soma >> 2): 20 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T16] (M2/M3) Fronteiras de classificação e divisão inteira por 2 com 1 °C (1, 9, 10, 25)
+Responsavel : Lana Dias, Libonina Nawa
+Inputs      : 1 (1, 9, 10, 25) -> 2 -> 3 -> 0
+Esperado    : Classificações: Frio, Frio, Ameno, Quente; Histograma com 0, 4, 5 e 12 asteriscos.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Resumo Estatistico e Classificacao ---
+Porto: 1 C - Frio
+Lisboa: 9 C - Frio
+Faro: 10 C - Ameno
+Chaves: 25 C - Quente
+Temperatura minima: 1 C (Porto)
+Temperatura maxima: 25 C (Chaves)
+Soma das temperaturas: 45
+Media inteira (soma >> 2): 11 C
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Histograma Textual (cada * = 2 C) ---
+Porto - 1
+Lisboa - 9 ****
+Faro - 10 *****
+Chaves - 25 ************
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
+
+================================================================================
+[T17] (M5) Extremos de alertas com 10, 15, 20, 25: zero alertas (L=30) e todas em alerta (L=10)
+Responsavel : Manuel Taboada
+Inputs      : 1 (10, 15, 20, 25) -> 5 (L=30) -> 5 (L=10) -> 0
+Esperado    : L=30 -> Máscara 0000, Nenhuma, Total 0; L=10 -> Máscara 1111, Porto, Lisboa, Faro, Chaves, Total 4.
+Resultado   : PASSOU (exit=0)
+--------------------------------------------------------------------------------
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Registo de Temperaturas (0 a 40 C) ---
+Temperatura do Porto: Temperatura de Lisboa: Temperatura de Faro: Temperatura de Chaves: Temperaturas registadas com sucesso!
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): Mascara de alertas (Porto..Chaves): 0000
+Cidades com alerta: Nenhuma
+Total de alertas ativos: 0
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+--- Analise de Alertas ---
+Introduza o limiar L (0 a 40): Mascara de alertas (Porto..Chaves): 1111
+Cidades com alerta: Porto, Lisboa, Faro, Chaves
+Total de alertas ativos: 4
+
+---------------- MENU PRINCIPAL ----------------
+1 - Registar ou substituir as quatro temperaturas
+2 - Apresentar resumo estatistico e classificacao
+3 - Apresentar histograma textual
+4 - Codificar e descodificar as temperaturas (32 bits)
+5 - Analisar alertas para um limiar indicado pelo utilizador
+0 - Terminar o programa
+------------------------------------------------
+Escolha uma opcao: 
+Programa terminado. Obrigado!
+
+
